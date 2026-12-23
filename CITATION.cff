@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Email spoofing protection in 18 Arab countries, December 2026"
+type: dataset
+authors:
+  - name: "ArabyHost"
+    website: "https://arabyhost.com/en/"
+date-released: "2026-12-23"
+version: "2026.12"
+license: CC-BY-4.0
+url: "https://arabyhost.com/en/guides/arab-dmarc-adoption/"
+repository-code: "https://github.com/arabyhost/arab-email-security"
+keywords: [DMARC, SPF, DNSSEC, MTA-STS, "email security", "Arab countries", "Middle East", DNS]
